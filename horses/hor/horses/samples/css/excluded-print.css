@@ -1,0 +1,26 @@
+body{
+                    font-family:Tahoma,Arial,sans-serif;
+                    padding:30px;
+                    color:#381c10;
+                }
+                h1{font-size:22px;margin-bottom:20px}
+                .excluded-card{
+                    border:1px solid #aaa;
+                    border-radius:12px;
+                    overflow:hidden;
+                }
+                .excluded-card-head,.excluded-card-body{padding:15px}
+                .excluded-card-head{border-bottom:1px solid #ddd}
+                .basic-grid,.parents-area,.parent-grid{
+                    display:grid;
+                    grid-template-columns:repeat(2,1fr);
+                    gap:8px;
+                }
+                .info-box,.parent-detail,.parent-box{
+                    border:1px solid #ddd;
+                    padding:9px;
+                    border-radius:8px;
+                }
+                .parent-actions,.replace-btn,.print-btn{display:none!important}
+                span{font-size:10px;color:#777}
+                strong{font-size:12px}

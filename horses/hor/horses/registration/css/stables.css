@@ -1,0 +1,443 @@
+body { margin: 0; }
+
+
+        
+:where(.registration-content) {
+            --primary: #4E271E;
+            --secondary: #9b8e87;
+            --neutral: #bab5b7;
+            --light: #dcdadd;
+            
+            --bg: #f5f3f3;
+            --line: #e6dfe1;
+        }
+
+
+        
+:where(.registration-content) * {
+            box-sizing: border-box;
+        }
+
+
+        
+:where(.registration-content) {
+            
+            background: var(--bg);
+            color: var(--primary);
+            font-family: Cairo, Tahoma, Arial, sans-serif;
+        
+min-height:100vh;}
+
+
+
+        
+/* المحتوى الرئيسي */
+
+
+        
+:where(.registration-content) .main {
+            margin-right: var(--sidebar, 275px);
+            padding: 26px 28px 45px;
+        }
+
+
+        
+:where(.registration-content) .shell {
+            max-width: 1500px;
+            margin: auto;
+        }
+
+
+
+        
+/* رأس الصفحة */
+
+
+        
+:where(.registration-content) .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+
+            margin-bottom: 16px;
+        }
+
+
+        
+:where(.registration-content) .top h1 {
+            margin: 0;
+            font-size: 21px;
+        }
+
+
+        
+:where(.registration-content) .top p {
+            margin: 4px 0 0;
+            color: #87797c;
+            font-size: 11px;
+        }
+
+
+
+        
+/* البحث */
+
+
+        
+:where(.registration-content) .search {
+            display: flex;
+            gap: 8px;
+
+            margin-bottom: 14px;
+            padding: 13px;
+
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+        }
+
+
+        
+:where(.registration-content) .search input {
+            flex: 1;
+
+            height: 41px;
+            padding: 0 11px;
+
+            border: 1px solid #d9d1d3;
+            border-radius: 9px;
+
+            font-family: inherit;
+        }
+
+
+
+        
+/* الأزرار */
+
+
+        
+:where(.registration-content) .btn {
+            padding: 10px 15px;
+
+            border: 0;
+            border-radius: 9px;
+
+            font-family: inherit;
+            font-weight: 800;
+            text-decoration: none;
+
+            cursor: pointer;
+        }
+
+
+        
+:where(.registration-content) .primary {
+            background: var(--primary);
+            color: #fff;
+        }
+
+
+        
+:where(.registration-content) .secondary {
+            background: #eee9ea;
+            color: var(--primary);
+        }
+
+
+
+        
+/* شبكة الإسطبلات */
+
+
+        
+:where(.registration-content) .grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+
+
+        
+/* البطاقة */
+
+
+        
+:where(.registration-content) .card {
+            overflow: hidden;
+
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 15px;
+        }
+
+
+        
+:where(.registration-content) .head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+
+            padding: 14px 15px;
+        }
+
+
+        
+:where(.registration-content) .head h2 {
+            margin: 0;
+            font-size: 14px;
+        }
+
+
+        
+:where(.registration-content) .meta {
+            margin-top: 3px;
+            color: #897b7e;
+            font-size: 9px;
+        }
+
+
+
+        
+/* عداد الخيول */
+
+
+        
+:where(.registration-content) .count {
+            display: grid;
+            place-items: center;
+
+            min-width: 58px;
+            height: 58px;
+
+            background: #f4ece8;
+            border-radius: 50%;
+
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+
+        
+:where(.registration-content) .count small {
+            display: block;
+            font-size: 7px;
+        }
+
+
+
+        
+/* التفاصيل */
+
+
+        
+:where(.registration-content) .details {
+            padding: 0 15px 14px;
+            border-top: 1px solid #eee;
+        }
+
+
+        
+:where(.registration-content) .info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+
+            padding: 11px 0;
+
+            font-size: 10px;
+        }
+
+
+
+        
+/* صورة الختم */
+
+
+        
+:where(.registration-content) .seal {
+            width: 70px;
+            height: 55px;
+
+            object-fit: contain;
+
+            border: 1px solid #ddd;
+            border-radius: 7px;
+
+            cursor: pointer;
+        }
+
+
+
+        
+/* زر عرض الخيول */
+
+
+        
+:where(.registration-content) .toggle {
+            width: 100%;
+            padding: 9px 11px;
+
+            text-align: right;
+
+            background: #faf8f7;
+            color: var(--primary);
+
+            border: 1px solid #eee;
+            border-radius: 9px;
+
+            font-family: inherit;
+            font-weight: 800;
+
+            cursor: pointer;
+        }
+
+
+
+        
+/* جدول الخيول */
+
+
+        
+:where(.registration-content) .horses {
+            display: none;
+
+            margin-top: 8px;
+            overflow: auto;
+        }
+
+
+        
+:where(.registration-content) .horses.show {
+            display: block;
+        }
+
+
+        
+:where(.registration-content) table {
+            width: 100%;
+            min-width: 650px;
+
+            border-collapse: collapse;
+        }
+
+
+        
+:where(.registration-content) th, :where(.registration-content) td {
+            padding: 8px;
+
+            text-align: right;
+
+            border-bottom: 1px solid #eee;
+
+            font-size: 9px;
+        }
+
+
+        
+:where(.registration-content) th {
+            background: #f7f4f4;
+        }
+
+
+
+        
+/* حالة عدم وجود نتائج */
+
+
+        
+:where(.registration-content) .empty {
+            padding: 35px;
+
+            text-align: center;
+
+            background: #fff;
+            border-radius: 14px;
+        }
+
+
+
+        
+/* تكبير صورة الختم */
+
+
+        
+:where(.registration-content) .light {
+            display: none;
+
+            position: fixed;
+            inset: 0;
+
+            z-index: 5000;
+
+            align-items: center;
+            justify-content: center;
+
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+
+        
+:where(.registration-content) .light.show {
+            display: flex;
+        }
+
+
+        
+:where(.registration-content) .light img {
+            max-width: 90vw;
+            max-height: 88vh;
+        }
+
+
+
+        
+/* الشاشات المتوسطة */
+
+
+        
+@media (max-width: 900px) {
+
+
+            
+:where(.registration-content) .grid {
+                grid-template-columns: 1fr;
+            }
+
+
+        
+}
+
+
+
+        
+/* الجوال */
+
+
+        
+@media (max-width: 768px) {
+
+
+            
+
+
+            
+:where(.registration-content) .main {
+                margin-right: var(--sidebar, 275px);
+                padding: 14px 10px;
+            }
+
+
+        
+}
+
+
+    
+@media (max-width: 768px) {
+:where(.registration-content) .main { margin-right: 0; }
+}
+
+:where(.registration-content) .reg-inline-1 { text-align: center; }

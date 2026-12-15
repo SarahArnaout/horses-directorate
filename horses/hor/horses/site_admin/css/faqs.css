@@ -1,0 +1,183 @@
+.faq-admin-page { --primary:#4E271E;
+            --secondary:#9b8e87;
+            --light:#f7f4f2;
+            --line:#ded6d2;
+            --text:#352824;
+            --muted:#81746e;
+            --white:#fff;
+            --danger:#8a3f45;
+            --success:#386044;
+             }
+.faq-admin-page, .faq-admin-page * { box-sizing:border-box }
+body { margin: 0; }
+.faq-admin-page { 
+            font-family:"Cairo",Tahoma,Arial,sans-serif;
+            background:#f7f5f4;
+            color:var(--text); }
+.faq-admin-page { margin-right:var(--sidebar, 275px);
+            padding:28px; }
+:where(.faq-admin-page) .faq-admin-shell { max-width:1180px;
+            margin-inline:auto; }
+:where(.faq-admin-page) .faq-admin-head { display:flex;
+            align-items:flex-end;
+            justify-content:space-between;
+            gap:24px;
+            margin-bottom:22px; }
+:where(.faq-admin-page) .faq-admin-head span { color:var(--muted);
+            font-size:12px; }
+:where(.faq-admin-page) .faq-admin-head h1 { margin:4px 0 0;
+            color:var(--primary);
+            font-size:27px; }
+:where(.faq-admin-page) .faq-admin-message { margin-bottom:18px;
+            padding:13px 15px;
+            border-radius:10px;
+            font-size:13px; }
+:where(.faq-admin-page) .faq-admin-message.success { background:#eaf2ec;
+            color:var(--success); }
+:where(.faq-admin-page) .faq-admin-message.error { background:#f5e9ea;
+            color:var(--danger); }
+:where(.faq-admin-page) .faq-admin-grid { display:grid;
+            grid-template-columns:minmax(320px,.42fr) minmax(0,.58fr);
+            gap:22px;
+            align-items:start; }
+:where(.faq-admin-page) .faq-admin-card { border:1px solid var(--line);
+            border-radius:18px;
+            background:var(--white);
+            box-shadow:0 10px 35px rgba(50,33,28,.04); }
+:where(.faq-admin-page) .faq-admin-form { position:sticky;
+            top:20px;
+            padding:22px; }
+:where(.faq-admin-page) .faq-admin-form h2, :where(.faq-admin-page) .faq-admin-list h2 { margin:0;
+            color:var(--primary);
+            font-size:17px; }
+:where(.faq-admin-page) .faq-admin-form p { margin:5px 0 20px;
+            color:var(--muted);
+            font-size:12px;
+            line-height:1.8; }
+:where(.faq-admin-page) .faq-admin-field { margin-bottom:14px; }
+:where(.faq-admin-page) .faq-admin-field label { display:block;
+            margin-bottom:6px;
+            color:var(--text);
+            font-size:12px;
+            font-weight:700; }
+:where(.faq-admin-page) .faq-admin-field input, :where(.faq-admin-page) .faq-admin-field textarea, :where(.faq-admin-page) .faq-admin-field select { width:100%;
+            border:1px solid #d8ceca;
+            border-radius:10px;
+            background:#fff;
+            color:var(--text);
+            font:inherit;
+            font-size:13px;
+            outline:none; }
+:where(.faq-admin-page) .faq-admin-field input, :where(.faq-admin-page) .faq-admin-field select { height:43px;
+            padding:0 12px; }
+:where(.faq-admin-page) .faq-admin-field textarea { min-height:150px;
+            resize:vertical;
+            padding:11px 12px;
+            line-height:1.8; }
+:where(.faq-admin-page) .faq-admin-field input:focus, :where(.faq-admin-page) .faq-admin-field textarea:focus, :where(.faq-admin-page) .faq-admin-field select:focus { border-color:var(--primary);
+            box-shadow:0 0 0 3px rgba(78,39,30,.07); }
+:where(.faq-admin-page) .faq-admin-row { display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:10px; }
+:where(.faq-admin-page) .faq-admin-actions { display:flex;
+            gap:8px;
+            margin-top:18px; }
+:where(.faq-admin-page) .faq-admin-actions button, :where(.faq-admin-page) .faq-admin-actions a, :where(.faq-admin-page) .faq-admin-item-actions button, :where(.faq-admin-page) .faq-admin-item-actions a { min-height:39px;
+            display:inline-flex;
+            align-items:center;
+            justify-content:center;
+            padding:0 13px;
+            border-radius:9px;
+            font:inherit;
+            font-size:12px;
+            font-weight:700;
+            text-decoration:none;
+            cursor:pointer; }
+:where(.faq-admin-page) .faq-admin-save { border:1px solid var(--primary);
+            background:var(--primary);
+            color:#fff; }
+:where(.faq-admin-page) .faq-admin-cancel { border:1px solid var(--line);
+            background:#fff;
+            color:var(--primary); }
+:where(.faq-admin-page) .faq-admin-list { overflow:hidden; }
+:where(.faq-admin-page) .faq-admin-list-head { display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:18px;
+            padding:20px 22px;
+            border-bottom:1px solid var(--line); }
+:where(.faq-admin-page) .faq-admin-count { min-width:32px;
+            height:30px;
+            display:grid;
+            place-items:center;
+            padding:0 8px;
+            border-radius:999px;
+            background:#eee8e5;
+            color:var(--primary);
+            font-size:12px;
+            font-weight:800; }
+:where(.faq-admin-page) .faq-admin-empty { padding:42px 20px;
+            color:var(--muted);
+            text-align:center;
+            font-size:13px; }
+:where(.faq-admin-page) .faq-admin-item { padding:19px 22px;
+            border-bottom:1px solid var(--line); }
+:where(.faq-admin-page) .faq-admin-item:last-child { border-bottom:0; }
+:where(.faq-admin-page) .faq-admin-item-top { display:flex;
+            align-items:flex-start;
+            justify-content:space-between;
+            gap:18px; }
+:where(.faq-admin-page) .faq-admin-item h3 { margin:0;
+            color:var(--primary);
+            font-size:14px;
+            line-height:1.8; }
+:where(.faq-admin-page) .faq-admin-item p { display:-webkit-box;
+            -webkit-box-orient:vertical;
+            -webkit-line-clamp:2;
+            overflow:hidden;
+            margin:7px 0 0;
+            color:var(--muted);
+            font-size:12px;
+            line-height:1.9; }
+:where(.faq-admin-page) .faq-admin-status { flex:0 0 auto;
+            padding:5px 9px;
+            border-radius:999px;
+            font-size:10px;
+            font-weight:800; }
+:where(.faq-admin-page) .faq-admin-status.published { background:#e8f1eb;
+            color:var(--success); }
+:where(.faq-admin-page) .faq-admin-status.draft { background:#eee9e6;
+            color:#786a64; }
+:where(.faq-admin-page) .faq-admin-item-bottom { display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:16px;
+            margin-top:14px; }
+:where(.faq-admin-page) .faq-admin-order { color:#9b8e87;
+            font-size:11px; }
+:where(.faq-admin-page) .faq-admin-item-actions { display:flex;
+            flex-wrap:wrap;
+            gap:6px; }
+:where(.faq-admin-page) .faq-admin-item-actions form { margin:0; }
+:where(.faq-admin-page) .faq-admin-edit { border:1px solid var(--line);
+            background:#fff;
+            color:var(--primary); }
+:where(.faq-admin-page) .faq-admin-toggle { border:1px solid #d8cec9;
+            background:#f8f4f2;
+            color:var(--primary); }
+:where(.faq-admin-page) .faq-admin-delete { border:1px solid #ead0d2;
+            background:#fff;
+            color:var(--danger); }
+@media(max-width:1000px){
+.faq-admin-page { 
+                padding:18px; }
+:where(.faq-admin-page) .faq-admin-grid { grid-template-columns:1fr; }
+:where(.faq-admin-page) .faq-admin-form { position:static; }
+}
+@media(max-width:600px){
+.faq-admin-page { padding:10px }
+:where(.faq-admin-page) .faq-admin-row { grid-template-columns:1fr }
+:where(.faq-admin-page) .faq-admin-item-top, :where(.faq-admin-page) .faq-admin-item-bottom { flex-direction:column;
+                align-items:stretch; }
+}
+@media (max-width: 768px) { .faq-admin-page { margin-right: 0; padding-top: 90px; } }

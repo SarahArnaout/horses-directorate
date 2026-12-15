@@ -1,0 +1,610 @@
+body { margin: 0; }
+
+
+:where(.registration-content) {
+   --primary: #4E271E;
+    --secondary:#9b8e87;
+    --neutral:#bab5b7;
+    --light:#dcdadd;
+    --bg:#f5f3f3;
+    --white:#fff;
+    --border:#e5e0e1;
+    --success:#42694c;
+    --danger:#88434c;
+    
+}
+
+
+
+:where(.registration-content) * {box-sizing:border-box}
+
+
+
+:where(.registration-content) {min-height:100vh;}
+
+
+
+:where(.registration-content) {
+    font-family:"Cairo",Tahoma,Arial,sans-serif;
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(220,218,221,.45),
+            transparent 30%
+        ),
+        var(--bg);
+    color:var(--primary);
+
+min-height:100vh;}
+
+
+
+:where(.registration-content) {
+    min-height:100vh;
+    direction:rtl;
+}
+
+
+
+:where(.registration-content) .ownership-page {
+    margin-right:
+        calc(var(--sidebar, 275px) + 18px);
+
+    padding:28px 30px 50px;
+}
+
+
+
+:where(.registration-content) .page-header {
+    margin-bottom:18px;
+}
+
+
+
+:where(.registration-content) .page-header h1 {
+    margin:0;
+    font-size:27px;
+}
+
+
+
+:where(.registration-content) .page-header p {
+    margin:4px 0 0;
+    color:#83787b;
+    font-size:11px;
+}
+
+
+
+:where(.registration-content) .alert {
+    margin-bottom:15px;
+    padding:12px 14px;
+    border-radius:10px;
+    font-size:10px;
+    font-weight:700;
+}
+
+
+
+:where(.registration-content) .alert.success {
+    border:1px solid #b9ccbd;
+    background:#edf5ef;
+    color:#376141;
+}
+
+
+
+:where(.registration-content) .alert.error {
+    border:1px solid #d8b9be;
+    background:#f5e9eb;
+    color:#7c3c45;
+}
+
+
+
+:where(.registration-content) .card {
+    margin-bottom:17px;
+    overflow:hidden;
+    border:1px solid var(--border);
+    border-radius:17px;
+    background:#fff;
+    box-shadow:
+        0 10px 30px
+        rgba(56,46,47,.06);
+}
+
+
+
+:where(.registration-content) .card-head {
+    padding:15px 18px;
+    border-bottom:
+        1px solid #ece7e8;
+}
+
+
+
+:where(.registration-content) .card-head h2 {
+    margin:0;
+    font-size:15px;
+}
+
+
+
+:where(.registration-content) .card-head p {
+    margin:3px 0 0;
+    color:#8d8285;
+    font-size:9px;
+}
+
+
+
+:where(.registration-content) .card-body {
+    padding:18px;
+}
+
+
+
+:where(.registration-content) .form-grid {
+    display:grid;
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+    gap:14px;
+}
+
+
+
+:where(.registration-content) .field.full {
+    grid-column:1 / -1;
+}
+
+
+
+:where(.registration-content) .field label {
+    display:block;
+    margin-bottom:6px;
+    font-size:10px;
+    font-weight:700;
+}
+
+
+
+:where(.registration-content) .field label b {
+    color:var(--danger);
+}
+
+
+
+:where(.registration-content) .field input, :where(.registration-content) .field select {
+    width:100%;
+    height:44px;
+    padding:0 11px;
+    border:1px solid #d8d1d3;
+    border-radius:10px;
+    outline:none;
+    background:#fff;
+    color:var(--primary);
+    font-family:inherit;
+    font-size:10px;
+}
+
+
+
+:where(.registration-content) .field input:focus, :where(.registration-content) .field select:focus {
+    border-color:var(--secondary);
+    box-shadow:
+        0 0 0 3px
+        rgba(155,142,135,.12);
+}
+
+
+
+:where(.registration-content) .lookup-row {
+    display:grid;
+    grid-template-columns:
+        minmax(0,1fr)
+        auto;
+    gap:8px;
+}
+
+
+
+:where(.registration-content) .lookup-btn {
+    min-width:86px;
+    border:0;
+    border-radius:10px;
+    background:var(--primary);
+    color:#fff;
+    cursor:pointer;
+    font-family:inherit;
+    font-size:9px;
+    font-weight:800;
+}
+
+
+
+:where(.registration-content) .lookup-message {
+    display:block;
+    min-height:16px;
+    margin-top:5px;
+    font-size:9px;
+    font-weight:700;
+}
+
+
+
+:where(.registration-content) .lookup-message.success {
+    color:var(--success);
+}
+
+
+
+:where(.registration-content) .lookup-message.error {
+    color:var(--danger);
+}
+
+
+
+:where(.registration-content) .horse-preview {
+    display:none;
+    grid-template-columns:
+        repeat(4,minmax(0,1fr));
+    gap:9px;
+    margin-top:14px;
+    padding:13px;
+    border:1px solid #e5dfe1;
+    border-radius:12px;
+    background:#faf8f9;
+}
+
+
+
+:where(.registration-content) .horse-preview.show {
+    display:grid;
+}
+
+
+
+:where(.registration-content) .preview-item {
+    padding:9px 10px;
+    border:1px solid #ebe5e7;
+    border-radius:9px;
+    background:#fff;
+}
+
+
+
+:where(.registration-content) .preview-item span {
+    display:block;
+    color:#918689;
+    font-size:8px;
+}
+
+
+
+:where(.registration-content) .preview-item strong {
+    display:block;
+    margin-top:3px;
+    font-size:10px;
+}
+
+
+
+:where(.registration-content) .upload-box {
+    position:relative;
+    min-height:130px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    border:1.5px dashed #c6bcbf;
+    border-radius:13px;
+    background:#faf8f9;
+    cursor:pointer;
+}
+
+
+
+:where(.registration-content) .upload-box input {
+    position:absolute;
+    width:1px;
+    height:1px;
+    opacity:0;
+    pointer-events:none;
+}
+
+
+
+:where(.registration-content) .upload-content {
+    text-align:center;
+    padding:20px;
+}
+
+
+
+:where(.registration-content) .upload-content strong {
+    display:block;
+    font-size:11px;
+}
+
+
+
+:where(.registration-content) .upload-content small {
+    display:block;
+    margin-top:4px;
+    color:#8e8386;
+    font-size:8px;
+}
+
+
+
+:where(.registration-content) .image-preview {
+    margin-top:10px;
+}
+
+
+
+:where(.registration-content) .image-preview img {
+    width:min(100%,350px);
+    max-height:250px;
+    display:block;
+    object-fit:cover;
+    border:1px solid #ddd6d8;
+    border-radius:11px;
+}
+
+
+
+:where(.registration-content) .form-actions {
+    display:flex;
+    justify-content:flex-end;
+    margin-top:17px;
+}
+
+
+
+:where(.registration-content) .save-btn {
+    min-height:42px;
+    padding:0 18px;
+    border:1px solid var(--primary);
+    border-radius:10px;
+    background:var(--primary);
+    color:#fff;
+    cursor:pointer;
+    font-family:inherit;
+    font-size:9px;
+    font-weight:800;
+}
+
+
+
+/* HISTORY */
+
+
+
+:where(.registration-content) .table-wrapper {
+    overflow-x:auto;
+}
+
+
+
+:where(.registration-content) .history-table {
+    width:100%;
+    min-width:950px;
+    border-collapse:collapse;
+}
+
+
+
+:where(.registration-content) .history-table th {
+    padding:10px 9px;
+    background:#f3f0f1;
+    color:#655a5d;
+    text-align:right;
+    font-size:8px;
+    font-weight:800;
+}
+
+
+
+:where(.registration-content) .history-table td {
+    padding:10px 9px;
+    border-bottom:
+        1px solid #eee9ea;
+    font-size:8px;
+}
+
+
+
+:where(.registration-content) .procedure-thumb {
+    width:58px;
+    height:42px;
+    overflow:hidden;
+    border:1px solid #ddd6d8;
+    border-radius:8px;
+}
+
+
+
+:where(.registration-content) .procedure-thumb img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    cursor:pointer;
+}
+
+
+
+/* LIGHTBOX */
+
+
+
+:where(.registration-content) .lightbox {
+    position:fixed;
+    inset:0;
+    z-index:6000;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    background:rgba(0,0,0,.86);
+}
+
+
+
+:where(.registration-content) .lightbox.show {
+    display:flex;
+}
+
+
+
+:where(.registration-content) .lightbox img {
+    max-width:95vw;
+    max-height:90vh;
+    border-radius:12px;
+}
+
+
+
+:where(.registration-content) .lightbox-close {
+    position:absolute;
+    top:20px;
+    left:20px;
+    width:40px;
+    height:40px;
+    border:0;
+    border-radius:50%;
+    background:#fff;
+    cursor:pointer;
+    font-size:20px;
+}
+
+
+
+@media(max-width:900px){
+
+    
+:where(.registration-content) .horse-preview {
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+
+}
+
+
+
+@media(max-width:820px){
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+:where(.registration-content) .ownership-page {
+        margin-right:
+            calc(var(--sidebar, 275px) + 12px);
+
+        padding:16px 12px 35px;
+    }
+
+
+}
+
+
+
+@media(max-width:600px){
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+:where(.registration-content) .ownership-page {
+        margin-right:
+            calc(var(--sidebar, 275px) + 8px);
+
+        padding:10px 7px 30px;
+    }
+
+
+    
+:where(.registration-content) .page-header h1 {
+        font-size:20px;
+    }
+
+
+    
+:where(.registration-content) .form-grid {
+        grid-template-columns:1fr;
+    }
+
+
+    
+:where(.registration-content) .field.full {
+        grid-column:auto;
+    }
+
+
+    
+:where(.registration-content) .horse-preview {
+        grid-template-columns:1fr;
+    }
+
+
+    
+:where(.registration-content) .lookup-row {
+        grid-template-columns:1fr;
+    }
+
+
+    
+:where(.registration-content) .lookup-btn {
+        min-height:42px;
+    }
+
+
+    
+:where(.registration-content) .save-btn {
+        width:100%;
+    }
+
+
+}
+
+
+@media (max-width: 768px) {
+:where(.registration-content) .ownership-page { margin-right: 0; }
+}
+
+:where(.registration-content) .reg-inline-1 { color:#42694c; }

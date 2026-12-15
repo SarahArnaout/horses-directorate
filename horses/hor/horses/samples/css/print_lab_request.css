@@ -1,0 +1,150 @@
+@page {
+    size: A4 landscape;
+    margin: 10mm;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000;
+    background: #fff;
+    font-size: 10px;
+}
+
+.print-page {
+    width: 100%;
+}
+
+.print-header {
+    text-align: center;
+    margin: 0 0 14px;
+}
+
+.print-header div {
+    line-height: 1.55;
+}
+
+.print-header .line-1 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.print-header .line-2 {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.print-header .line-3 {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th,
+td {
+    border: 1px solid #000;
+    padding: 5px 4px;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 1.35;
+    word-break: break-word;
+}
+
+th {
+    font-size: 9px;
+    font-weight: 700;
+}
+
+td {
+    font-size: 9px;
+}
+
+.col-sample {
+    width: 8%;
+}
+
+.col-name {
+    width: 12%;
+}
+
+.col-gender {
+    width: 5%;
+}
+
+.col-birth {
+    width: 8%;
+}
+
+.col-parent-name {
+    width: 11%;
+}
+
+.col-parent-sample {
+    width: 8%;
+}
+
+.col-parent-lab {
+    width: 8%;
+}
+
+.col-type {
+    width: 5%;
+}
+
+.col-material {
+    width: 6%;
+}
+
+.footer-notes {
+    margin-top: 16px;
+    text-align: left;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.request-row {
+    display: grid;
+    grid-template-columns: 55px auto;
+    justify-content: start;
+}
+
+.request-label {
+    font-weight: 700;
+}
+.no-data {
+    padding: 20px;
+    text-align: center;
+}
+
+.print-actions {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.print-actions button {
+    padding: 7px 14px;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+@media print {
+    .print-actions {
+        display: none !important;
+    }
+}

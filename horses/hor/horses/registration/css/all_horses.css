@@ -1,0 +1,1202 @@
+body { margin: 0; }
+
+
+:where(.registration-content) {
+    --primary: #4E271E;
+    --secondary:#9b8e87;
+    --neutral:#bab5b7;
+    --light:#dcdadd;
+    --bg:#f5f3f3;
+    --white:#fff;
+    --border:#e5e0e1;
+    --success:#42694c;
+    --danger:#88434c;
+    --warning:#94713f;
+    
+}
+
+
+
+:where(.registration-content) * {box-sizing:border-box}
+
+
+
+:where(.registration-content) {min-height:100vh;}
+
+
+
+:where(.registration-content) {
+    font-family:"Cairo",Tahoma,Arial,sans-serif;
+    background:
+        radial-gradient(circle at top left,rgba(220,218,221,.45),transparent 30%),
+        var(--bg);
+    color:var(--primary);
+
+min-height:100vh;}
+
+
+
+:where(.registration-content) {
+    min-height:100vh;
+    direction:rtl;
+}
+
+
+
+:where(.registration-content) .horses-page {
+    margin-right:calc(var(--sidebar, 275px) + 18px);
+    padding:28px 30px 50px;
+}
+
+
+
+/* HEADER */
+
+
+
+:where(.registration-content) .page-header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:18px;
+    margin-bottom:18px;
+}
+
+
+
+:where(.registration-content) .page-header h1 {
+    margin:0;
+    font-size:20px;
+}
+
+
+
+:where(.registration-content) .page-header p {
+    margin:4px 0 0;
+    color:#83787b;
+    font-size:13px;
+}
+
+
+
+:where(.registration-content) .header-actions {
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+
+
+:where(.registration-content) .action-btn {
+    min-height:43px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 16px;
+    border-radius:10px;
+    text-decoration:none;
+    font-size:11px;
+    font-weight:800;
+}
+
+
+
+:where(.registration-content) .action-btn.primary {
+    border:1px solid var(--primary);
+    background:var(--primary);
+    color:#fff;
+}
+
+
+
+:where(.registration-content) .action-btn.excel {
+    border:1px solid #b9c9bd;
+    background:#edf5ef;
+    color:#355e40;
+}
+
+
+
+/* STATS */
+
+
+
+:where(.registration-content) .statistics {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:11px;
+    margin-bottom:17px;
+}
+
+
+
+:where(.registration-content) .stat-card {
+    position:relative;
+    overflow:hidden;
+    padding:15px 16px;
+    border:1px solid var(--border);
+    border-radius:14px;
+    background:#fff;
+    box-shadow:0 7px 22px rgba(56,46,47,.04);
+}
+
+
+
+:where(.registration-content) .stat-card::after {
+    content:"";
+    position:absolute;
+    top:0;
+    right:0;
+    width:4px;
+    height:100%;
+    background:var(--secondary);
+}
+
+
+
+:where(.registration-content) .stat-card span {
+    display:block;
+    color:#84797c;
+    font-size:10px;
+}
+
+
+
+:where(.registration-content) .stat-card strong {
+    display:block;
+    margin-top:3px;
+    font-size:23px;
+}
+
+
+
+/* FILTERS */
+
+
+
+:where(.registration-content) .filters-card {
+    margin-bottom:17px;
+    padding:17px;
+    border:1px solid var(--border);
+    border-radius:17px;
+    background:#fff;
+    box-shadow:0 8px 24px rgba(56,46,47,.05);
+}
+
+
+
+:where(.registration-content) .filters-card h2 {
+    margin:0 0 13px;
+    font-size:14px;
+}
+
+
+
+:where(.registration-content) .filters-grid {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:10px;
+}
+
+
+
+:where(.registration-content) .filter-field label {
+    display:block;
+    margin-bottom:5px;
+    font-size:11px;
+    font-weight:700;
+}
+
+
+
+:where(.registration-content) .filter-field input, :where(.registration-content) .filter-field select {
+    width:100%;
+    height:41px;
+    padding:0 10px;
+    border:1px solid #d8d1d3;
+    border-radius:9px;
+    outline:none;
+    background:#fff;
+    color:var(--primary);
+    font-family:inherit;
+    font-size:13px;
+}
+
+
+
+:where(.registration-content) .filter-field input:focus, :where(.registration-content) .filter-field select:focus {
+    border-color:var(--secondary);
+    box-shadow:0 0 0 3px rgba(155,142,135,.12);
+}
+
+
+
+:where(.registration-content) .filter-wide {
+    grid-column:span 2;
+}
+
+
+
+:where(.registration-content) .filter-actions {
+    display:flex;
+    align-items:flex-end;
+    gap:7px;
+}
+
+
+
+:where(.registration-content) .filter-btn, :where(.registration-content) .reset-btn {
+    min-height:41px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 15px;
+    border-radius:9px;
+    font-family:inherit;
+    font-size:11px;
+    font-weight:800;
+    cursor:pointer;
+    text-decoration:none;
+}
+
+
+
+:where(.registration-content) .filter-btn {
+    border:1px solid var(--primary);
+    background:var(--primary);
+    color:#fff;
+}
+
+
+
+:where(.registration-content) .reset-btn {
+    border:1px solid #d4cdcf;
+    background:#fff;
+    color:var(--primary);
+}
+
+
+
+/* TABLE */
+
+
+
+:where(.registration-content) .table-card {
+    overflow:hidden;
+    border:1px solid var(--border);
+    border-radius:17px;
+    background:#fff;
+    box-shadow:0 10px 30px rgba(56,46,47,.06);
+}
+
+
+
+:where(.registration-content) .table-head {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    padding:14px 17px;
+    border-bottom:1px solid #ece7e8;
+}
+
+
+
+:where(.registration-content) .table-head h2 {
+    margin:0;
+    font-size:14px;
+}
+
+
+
+:where(.registration-content) .table-head small {
+    color:#8d8285;
+    font-size:11px;
+}
+
+
+
+:where(.registration-content) .table-wrapper {
+    overflow-x:auto;
+}
+
+
+
+:where(.registration-content) .horses-table {
+    width:100%;
+    min-width:900px;
+    border-collapse:collapse;
+}
+
+
+
+:where(.registration-content) .horses-table th {
+    padding:10px 9px;
+    background:#f3f0f1;
+    color:#655a5d;
+    text-align:right;
+    font-size:10px;
+    font-weight:800;
+    white-space:nowrap;
+}
+
+
+
+:where(.registration-content) .horses-table td {
+    padding:10px 9px;
+    border-bottom:1px solid #eee9ea;
+    vertical-align:middle;
+    font-size:10px;
+}
+
+
+
+:where(.registration-content) .horses-table tbody tr:hover {
+    background:#fbfafa;
+}
+
+
+
+:where(.registration-content) .horse-cell {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    min-width:170px;
+}
+
+
+
+:where(.registration-content) .horse-thumb {
+    width:48px;
+    height:40px;
+    flex:0 0 48px;
+    overflow:hidden;
+    border:1px solid #ded7d9;
+    border-radius:8px;
+    background:#f0eded;
+}
+
+
+
+:where(.registration-content) .horse-thumb img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+
+
+:where(.registration-content) .horse-name strong {
+    display:block;
+    font-size:11px;
+}
+
+
+
+:where(.registration-content) .horse-name span {
+    display:block;
+    margin-top:2px;
+    color:#918689;
+    font-size:7px;
+}
+
+
+
+:where(.registration-content) .badge {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:24px;
+    padding:3px 8px;
+    border-radius:20px;
+    font-size:7px;
+    font-weight:800;
+    white-space:nowrap;
+}
+
+
+
+:where(.registration-content) .badge.success {
+    color:#396043;
+    background:#eaf3ec;
+}
+
+
+
+:where(.registration-content) .badge.warning {
+    color:#866536;
+    background:#f6f0e5;
+}
+
+
+
+:where(.registration-content) .badge.danger {
+    color:#80404a;
+    background:#f5e8ea;
+}
+
+
+
+:where(.registration-content) .badge.neutral {
+    color:#655a5d;
+    background:#efebec;
+}
+
+
+
+:where(.registration-content) .profile-btn {
+    min-height:31px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 10px;
+    border:1px solid var(--primary);
+    border-radius:8px;
+    background:#fff;
+    color:var(--primary);
+    text-decoration:none;
+    font-size:10px;
+    font-weight:800;
+}
+
+
+
+:where(.registration-content) .empty {
+    padding:45px 20px;
+    text-align:center;
+    color:#918689;
+}
+
+
+
+
+/* PAGINATION */
+
+
+
+:where(.registration-content) .pagination-wrap {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:14px;
+    padding:14px 17px;
+    border-top:1px solid #ece7e8;
+    background:#faf9f9;
+}
+
+
+
+:where(.registration-content) .pagination-info {
+    color:#82777a;
+    font-size:10px;
+}
+
+
+
+:where(.registration-content) .pagination {
+    display:flex;
+    align-items:center;
+    gap:5px;
+    flex-wrap:wrap;
+}
+
+
+
+:where(.registration-content) .page-link {
+    min-width:34px;
+    height:34px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 8px;
+    border:1px solid #d8d1d3;
+    border-radius:8px;
+    background:#fff;
+    color:var(--primary);
+    text-decoration:none;
+    font-size:10px;
+    font-weight:800;
+}
+
+
+
+:where(.registration-content) .page-link:hover {
+    border-color:var(--secondary);
+}
+
+
+
+:where(.registration-content) .page-link.active {
+    border-color:var(--primary);
+    background:var(--primary);
+    color:#fff;
+}
+
+
+
+:where(.registration-content) .page-link.disabled {
+    opacity:.4;
+    pointer-events:none;
+}
+
+
+
+
+:where(.registration-content) .flash-message {
+    margin-bottom:15px;
+    padding:12px 14px;
+    border-radius:10px;
+    font-size:11px;
+    font-weight:700;
+}
+
+
+
+:where(.registration-content) .flash-message.success {
+    background:#edf5ef;
+    color:#376141;
+}
+
+
+
+:where(.registration-content) .flash-message.error {
+    background:#f5e9eb;
+    color:#7c3c45;
+}
+
+
+
+:where(.registration-content) .edit-modal {
+    position:fixed;
+    inset:0;
+    z-index:7000;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:18px;
+    background:rgba(32,24,25,.72);
+    backdrop-filter:blur(5px);
+}
+
+
+
+:where(.registration-content) .edit-modal.show {
+    display:flex;
+}
+
+
+
+:where(.registration-content) .edit-modal-box {
+    width:min(1050px,100%);
+    max-height:94vh;
+    overflow:auto;
+    border-radius:18px;
+    background:#fff;
+    box-shadow:0 25px 80px rgba(0,0,0,.28);
+}
+
+
+
+:where(.registration-content) .edit-modal-header {
+    position:sticky;
+    top:0;
+    z-index:3;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    padding:15px 18px;
+    border-bottom:1px solid #ece7e8;
+    background:#fff;
+}
+
+
+
+:where(.registration-content) .edit-modal-header h3 {
+    margin:0;
+    font-size:16px;
+}
+
+
+
+:where(.registration-content) .edit-modal-body {
+    padding:18px;
+}
+
+
+
+:where(.registration-content) .edit-grid {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:11px;
+}
+
+
+
+:where(.registration-content) .edit-field label {
+    display:block;
+    margin-bottom:5px;
+    font-size:10px;
+    font-weight:800;
+}
+
+
+
+:where(.registration-content) .edit-field input, :where(.registration-content) .edit-field select, :where(.registration-content) .edit-field textarea {
+    width:100%;
+    border:1px solid #d8d1d3;
+    border-radius:9px;
+    font-family:inherit;
+    color:var(--primary);
+    background:#fff;
+}
+
+
+
+:where(.registration-content) .edit-field input, :where(.registration-content) .edit-field select {
+    height:42px;
+    padding:0 10px;
+}
+
+
+
+:where(.registration-content) .edit-field textarea {
+    min-height:100px;
+    padding:10px;
+    resize:vertical;
+}
+
+
+
+:where(.registration-content) .edit-field.wide {
+    grid-column:span 3;
+}
+
+
+
+:where(.registration-content) .deceased-check {
+    min-height:42px;
+    display:flex;
+    align-items:center;
+    gap:9px;
+    padding:0 11px;
+    border:1px solid #d8d1d3;
+    border-radius:9px;
+    background:#faf9f9;
+}
+
+
+
+:where(.registration-content) .deceased-check input {
+    width:18px;
+    height:18px;
+    accent-color:var(--primary);
+}
+
+
+
+:where(.registration-content) .parent-search {
+    position:relative;
+}
+
+
+
+:where(.registration-content) .parent-results {
+    position:absolute;
+    z-index:20;
+    top:calc(100% + 4px);
+    right:0;
+    left:0;
+    display:none;
+    max-height:220px;
+    overflow:auto;
+    border:1px solid #ddd5d7;
+    border-radius:9px;
+    background:#fff;
+    box-shadow:0 12px 30px rgba(0,0,0,.12);
+}
+
+
+
+:where(.registration-content) .parent-results.show {
+    display:block;
+}
+
+
+
+:where(.registration-content) .parent-result {
+    padding:9px 10px;
+    border-bottom:1px solid #eee9ea;
+    cursor:pointer;
+    font-size:10px;
+}
+
+
+
+:where(.registration-content) .parent-result:hover {
+    background:#f7f4f4;
+}
+
+
+
+:where(.registration-content) .edit-actions {
+    display:flex;
+    justify-content:flex-end;
+    gap:8px;
+    margin-top:16px;
+}
+
+
+
+:where(.registration-content) .edit-save {
+    min-height:42px;
+    padding:0 17px;
+    border:1px solid var(--primary);
+    border-radius:9px;
+    background:var(--primary);
+    color:#fff;
+    font-family:inherit;
+    font-size:11px;
+    font-weight:800;
+    cursor:pointer;
+}
+
+
+
+:where(.registration-content) .edit-cancel {
+    min-height:42px;
+    padding:0 17px;
+    border:1px solid #d4cdcf;
+    border-radius:9px;
+    background:#fff;
+    color:var(--primary);
+    font-family:inherit;
+    font-size:11px;
+    font-weight:800;
+    cursor:pointer;
+}
+
+
+
+:where(.registration-content) .details-actions {
+    display:flex;
+    justify-content:flex-end;
+    margin-top:15px;
+}
+
+
+
+@media(max-width:900px){
+
+    
+:where(.registration-content) .edit-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    
+:where(.registration-content) .edit-field.wide {
+        grid-column:span 2;
+    }
+
+
+}
+
+
+
+@media(max-width:600px){
+
+    
+:where(.registration-content) .edit-grid {
+        grid-template-columns:1fr;
+    }
+
+    
+:where(.registration-content) .edit-field.wide {
+        grid-column:auto;
+    }
+
+
+}
+
+
+
+/* DETAILS MODAL */
+
+
+
+:where(.registration-content) .details-modal {
+    position:fixed;
+    inset:0;
+    z-index:6000;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:18px;
+    background:rgba(32,24,25,.68);
+    backdrop-filter:blur(5px);
+}
+
+
+
+:where(.registration-content) .details-modal.show {
+    display:flex;
+}
+
+
+
+:where(.registration-content) .details-modal-box {
+    width:min(980px,100%);
+    max-height:92vh;
+    overflow:auto;
+    border-radius:18px;
+    background:#fff;
+    box-shadow:0 25px 80px rgba(0,0,0,.28);
+}
+
+
+
+:where(.registration-content) .details-modal-header {
+    position:sticky;
+    top:0;
+    z-index:2;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    padding:15px 18px;
+    border-bottom:1px solid #ece7e8;
+    background:#fff;
+}
+
+
+
+:where(.registration-content) .details-modal-header h3 {
+    margin:0;
+    font-size:16px;
+}
+
+
+
+:where(.registration-content) .details-close {
+    width:36px;
+    height:36px;
+    display:grid;
+    place-items:center;
+    border:0;
+    border-radius:10px;
+    background:#f1eeee;
+    color:var(--primary);
+    cursor:pointer;
+    font-size:20px;
+}
+
+
+
+:where(.registration-content) .details-modal-body {
+    padding:18px;
+}
+
+
+
+:where(.registration-content) .modal-horse-top {
+    display:grid;
+    grid-template-columns:120px minmax(0,1fr);
+    gap:16px;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+
+
+:where(.registration-content) .modal-horse-image {
+    width:120px;
+    height:100px;
+    overflow:hidden;
+    border:1px solid #ded7d9;
+    border-radius:13px;
+    background:#f1eeee;
+}
+
+
+
+:where(.registration-content) .modal-horse-image img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+
+
+:where(.registration-content) .modal-horse-title strong {
+    display:block;
+    font-size:17px;
+}
+
+
+
+:where(.registration-content) .modal-horse-title span {
+    display:block;
+    margin-top:3px;
+    color:#8d8285;
+    font-size:13px;
+}
+
+
+
+:where(.registration-content) .details-grid {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:10px;
+}
+
+
+
+:where(.registration-content) .detail-item {
+    min-width:0;
+    padding:11px 12px;
+    border:1px solid #e8e2e4;
+    border-radius:11px;
+    background:#faf9f9;
+}
+
+
+
+:where(.registration-content) .detail-item.wide {
+    grid-column:span 3;
+}
+
+
+
+:where(.registration-content) .detail-item span {
+    display:block;
+    color:#8d8285;
+    font-size:10px;
+}
+
+
+
+:where(.registration-content) .detail-item strong {
+    display:block;
+    margin-top:4px;
+    overflow-wrap:anywhere;
+    font-size:13px;
+    line-height:1.7;
+}
+
+
+
+:where(.registration-content) .view-btn {
+    min-height:32px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 12px;
+    border:1px solid var(--primary);
+    border-radius:8px;
+    background:var(--primary);
+    color:#fff;
+    cursor:pointer;
+    font-family:inherit;
+    font-size:10px;
+    font-weight:800;
+}
+
+
+
+@media(max-width:700px){
+
+    
+:where(.registration-content) .details-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+
+    
+:where(.registration-content) .detail-item.wide {
+        grid-column:span 2;
+    }
+
+
+    
+:where(.registration-content) .modal-horse-top {
+        grid-template-columns:90px minmax(0,1fr);
+    }
+
+
+    
+:where(.registration-content) .modal-horse-image {
+        width:90px;
+        height:78px;
+    }
+
+
+}
+
+
+
+@media(max-width:480px){
+
+    
+:where(.registration-content) .details-grid {
+        grid-template-columns:1fr;
+    }
+
+
+    
+:where(.registration-content) .detail-item.wide {
+        grid-column:auto;
+    }
+
+
+}
+
+
+
+
+/* RESPONSIVE */
+
+
+
+@media(max-width:1200px){
+
+    
+:where(.registration-content) .statistics {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+
+    
+:where(.registration-content) .filters-grid {
+        grid-template-columns:repeat(3,minmax(0,1fr));
+    }
+
+
+}
+
+
+
+@media(max-width:820px){
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+:where(.registration-content) .horses-page {
+        margin-right:calc(var(--sidebar, 275px) + 12px);
+        padding:16px 12px 35px;
+    }
+
+
+    
+:where(.registration-content) .page-header {
+        align-items:stretch;
+        flex-direction:column;
+    }
+
+
+    
+:where(.registration-content) .header-actions {
+        width:100%;
+    }
+
+
+    
+:where(.registration-content) .action-btn {
+        flex:1;
+    }
+
+
+    
+:where(.registration-content) .filters-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+
+}
+
+
+
+@media(max-width:600px){
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+:where(.registration-content) .horses-page {
+        margin-right:calc(var(--sidebar, 275px) + 8px);
+        padding:10px 7px 30px;
+    }
+
+
+    
+:where(.registration-content) .page-header h1 {
+        font-size:20px;
+    }
+
+
+    
+:where(.registration-content) .statistics, :where(.registration-content) .filters-grid {
+        grid-template-columns:1fr;
+    }
+
+
+    
+:where(.registration-content) .filter-wide {
+        grid-column:auto;
+    }
+
+
+    
+:where(.registration-content) .filter-actions {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+    }
+
+
+    
+:where(.registration-content) .pagination-wrap {
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+
+}
+
+
+@media (max-width: 768px) {
+:where(.registration-content) .horses-page { margin-right: 0; }
+}
+
+:where(.registration-content) .reg-inline-1 { background:#f3f0f1; }
