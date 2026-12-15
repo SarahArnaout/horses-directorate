@@ -1,0 +1,8 @@
+
+<!doctype html><html lang="ar" dir="rtl"><head>
+    
+     <link rel="icon" type="image/jpeg" href="../photo/logo.jpeg">
+
+    <link rel="shortcut icon" type="image/jpeg" href="../photo/logo.jpeg">
+    
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إضافة مدير موقع</title><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/create_website_admin.css"></head><body><?php require $sidebarFile; ?><main class="main"><h1>إضافة مدير للموقع</h1><p class="admin-description">هذا الحساب يدير الأخبار والمقالات وخدمات المديرية فقط، ولا يملك صلاحيات مدير نظام الخيول.</p><?php if($message):?><div class="msg ok"><?=htmlspecialchars($message,ENT_QUOTES,'UTF-8')?></div><?php endif;?><?php if($error):?><div class="msg err"><?=htmlspecialchars($error,ENT_QUOTES,'UTF-8')?></div><?php endif;?><form class="card" method="post"><input type="hidden" name="csrf_token" value="<?=htmlspecialchars((string)$_SESSION['csrf_token'],ENT_QUOTES,'UTF-8')?>"><div class="field"><label>الاسم الكامل</label><input name="full_name" required></div><div class="field"><label>اسم المستخدم</label><input name="username" required autocomplete="off"></div><div class="field"><label>البريد الإلكتروني</label><input name="email" type="email" required></div><div class="field"><label>كلمة المرور</label><input name="password" type="password" minlength="12" maxlength="72" required autocomplete="new-password"></div><button class="btn" type="submit">إنشاء مدير الموقع</button></form></main></body></html>
