@@ -1,0 +1,1134 @@
+
+
+.dashboard-content{
+    /* نفس المتغيرات المستخدمة في all_hores والـ sidebar */
+    --primary:#4E271E;
+    --secondary:#9b8e87;
+    --neutral:#bab5b7;
+    --light:#dcdadd;
+    --background:#f5f3f3;
+    --white:#fff;
+    
+
+    /* ألوان الـ Dashboard */
+    --brown-950:#32160f;
+    --brown-900:#4E271E;
+    --brown-800:#61372b;
+    --brown-700:#79503f;
+    --brown-600:#956c56;
+    --brown-500:#B18468;
+    --brown-400:#C8A486;
+    --brown-300:#DCC3AA;
+    --brown-200:#EAD8C6;
+    --brown-100:#F5ECE3;
+
+    --cream:#FCFAF7;
+    --surface:#FFFFFF;
+    --text:#4E271E;
+    --muted:#8A7770;
+    --line:#E8DDD6;
+}
+
+.dashboard-content *{
+    box-sizing:border-box;
+}
+
+.dashboard-content{
+    margin:0;
+    padding:0;
+    min-height:100%;
+}
+
+.dashboard-content{
+    font-family:
+        "Cairo",
+        Tahoma,
+        Arial,
+        sans-serif;
+
+    background:var(--background);
+    color:var(--text);
+}
+
+.dashboard-content button, .dashboard-content select, .dashboard-content input{
+    font-family:inherit;
+}
+
+.dashboard-content{
+    min-height:100vh;
+    direction:rtl;
+}
+
+.dashboard-content.main-content{
+    margin-right:var(--sidebar, 275px);
+
+    min-height:100vh;
+
+    padding:
+        22px 26px
+        45px;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.dashboard-content .dashboard-shell{
+    max-width:1650px;
+    margin:0 auto;
+}
+
+.dashboard-content .dashboard-top{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:18px;
+
+    margin-bottom:17px;
+
+    padding:
+        18px 20px;
+
+    border:
+        1px solid var(--line);
+
+    border-radius:16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff 0%,
+            #fbf7f3 100%
+        );
+
+    box-shadow:
+        0 8px 30px
+        rgba(78,39,30,.045);
+}
+
+.dashboard-content .dashboard-title{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.dashboard-content .dashboard-icon{
+    width:48px;
+    height:48px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    flex:0 0 auto;
+
+    border-radius:14px;
+
+    background:var(--brown-100);
+    color:var(--brown-900);
+
+    font-size:25px;
+}
+
+.dashboard-content .dashboard-title h1{
+    margin:0;
+
+    font-size:24px;
+    font-weight:800;
+}
+
+.dashboard-content .dashboard-title p{
+    margin:
+        3px 0 0;
+
+    color:var(--muted);
+
+    font-size:11px;
+}
+
+.dashboard-content .dashboard-controls{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.dashboard-content .updated-at{
+    display:flex;
+    align-items:center;
+    gap:6px;
+
+    color:var(--muted);
+
+    font-size:10px;
+}
+
+.dashboard-content .year-form{
+    display:flex;
+    align-items:center;
+    gap:7px;
+}
+
+.dashboard-content .year-form label{
+    font-size:10px;
+    font-weight:800;
+}
+
+.dashboard-content .year-form select{
+    min-width:90px;
+    height:38px;
+
+    padding:0 9px;
+
+    border:
+        1px solid var(--line);
+
+    border-radius:9px;
+
+    outline:none;
+
+    background:#fff;
+    color:var(--text);
+
+    font-size:11px;
+    font-weight:700;
+}
+
+/* =========================================
+   KPI CARDS
+========================================= */
+
+.dashboard-content .kpi-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,minmax(0,1fr));
+
+    gap:12px;
+
+    margin-bottom:14px;
+}
+
+.dashboard-content .kpi-card{
+    position:relative;
+
+    min-height:132px;
+
+    display:flex;
+    align-items:center;
+    gap:14px;
+
+    overflow:hidden;
+
+    padding:17px;
+
+    border:
+        1px solid var(--line);
+
+    border-radius:16px;
+
+    background:#fff;
+
+    box-shadow:
+        0 8px 26px
+        rgba(78,39,30,.04);
+}
+
+.dashboard-content .kpi-card::after{
+    content:"";
+
+    position:absolute;
+    left:-35px;
+    bottom:-45px;
+
+    width:115px;
+    height:115px;
+
+    border-radius:50%;
+
+    background:
+        rgba(177,132,104,.07);
+}
+
+.dashboard-content .kpi-icon{
+    width:58px;
+    height:58px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    flex:0 0 auto;
+
+    border:
+        1px solid var(--brown-200);
+
+    border-radius:50%;
+
+    background:
+        var(--brown-100);
+
+    color:var(--brown-900);
+
+    font-size:25px;
+}
+
+.dashboard-content .kpi-body{
+    min-width:0;
+}
+
+.dashboard-content .kpi-label{
+    display:block;
+
+    margin-bottom:4px;
+
+    color:#6F5B54;
+
+    font-size:11px;
+    font-weight:700;
+}
+
+.dashboard-content .kpi-value{
+    display:block;
+
+    color:var(--brown-950);
+
+    font-size:30px;
+    font-weight:800;
+
+    line-height:1.15;
+}
+
+.dashboard-content .kpi-meta{
+    display:block;
+
+    margin-top:5px;
+
+    color:var(--muted);
+
+    font-size:9px;
+}
+
+/* =========================================
+   ANALYTICS GRID
+========================================= */
+
+.dashboard-content .analytics-grid{
+    display:grid;
+
+    grid-template-columns:
+        minmax(260px,.75fr)
+        minmax(390px,1.05fr)
+        minmax(520px,1.75fr);
+
+    gap:12px;
+
+    align-items:stretch;
+}
+
+.dashboard-content .panel{
+    min-width:0;
+
+    border:
+        1px solid var(--line);
+
+    border-radius:16px;
+
+    background:#fff;
+
+    box-shadow:
+        0 8px 26px
+        rgba(78,39,30,.04);
+}
+
+.dashboard-content .panel-head{
+    padding:
+        14px 16px 0;
+}
+
+.dashboard-content .panel-head h2{
+    margin:0;
+
+    font-size:14px;
+    font-weight:800;
+}
+
+.dashboard-content .panel-head p{
+    margin:
+        4px 0 0;
+
+    color:var(--muted);
+
+    font-size:9px;
+}
+
+.dashboard-content .panel-body{
+    padding:14px 16px 17px;
+}
+
+.dashboard-content .chart-box{
+    position:relative;
+    height:330px;
+}
+
+.dashboard-content .chart-box.compact{
+    height:315px;
+}
+
+/* =========================================
+   MAP
+========================================= */
+
+.dashboard-content .map-panel{
+    grid-row:
+        span 2;
+}
+
+.dashboard-content .map-wrap{
+    position:relative;
+
+    min-height:620px;
+
+    overflow:hidden;
+
+    padding:6px;
+
+    border-radius:0 0 16px 16px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #fff 0%,
+            #fcf8f3 100%
+        );
+}
+
+.dashboard-content .syria-map{
+    width:100%;
+    height:620px;
+
+    display:block;
+}
+
+.dashboard-content .syria-country{
+    fill:#E7D5C2;
+
+    stroke:#A98469;
+    stroke-width:2.2;
+
+    filter:
+        drop-shadow(
+            0 7px 13px
+            rgba(78,39,30,.12)
+        );
+}
+
+
+
+.dashboard-content .gov-point{
+    cursor:pointer;
+}
+
+.dashboard-content .gov-point circle{
+    fill:var(--brown-900);
+    transform:scale(1.45);
+    transform-box:fill-box;
+    transform-origin:center;
+
+    stroke:#fff;
+    stroke-width:2.4;
+
+    transition:
+        r .16s ease,
+        fill .16s ease,
+        filter .16s ease;
+}
+
+.dashboard-content .gov-point:hover circle{
+    fill:var(--brown-600);
+    filter:
+        drop-shadow(
+            0 2px 5px
+            rgba(78,39,30,.35)
+        );
+}
+
+.dashboard-content .gov-point text{
+    fill:#4B342D;
+
+    font-family:"Cairo",sans-serif;
+
+    font-size:12px;
+    font-weight:800;
+
+    pointer-events:none;
+
+    paint-order:stroke;
+
+    stroke:#FFF7F0;
+    stroke-width:4px;
+    stroke-linejoin:round;
+}
+
+.dashboard-content .map-tooltip{
+    position:absolute;
+    z-index:30;
+
+    display:none;
+
+    width:190px;
+
+    padding:11px 12px;
+
+    border:
+        1px solid #D5C1B2;
+
+    border-radius:10px;
+
+    background:
+        rgba(255,255,255,.97);
+
+    color:var(--text);
+
+    box-shadow:
+        0 10px 28px
+        rgba(78,39,30,.16);
+
+    font-size:10px;
+
+    line-height:1.9;
+
+    pointer-events:none;
+}
+
+.dashboard-content .map-tooltip strong{
+    display:block;
+
+    margin-bottom:4px;
+
+    color:var(--brown-900);
+
+    font-size:12px;
+}
+
+.dashboard-content .map-hint{
+    position:absolute;
+
+    right:18px;
+    bottom:15px;
+
+    color:var(--muted);
+
+    font-size:9px;
+}
+
+
+.dashboard-content .event-list{
+    display:flex;
+    flex-direction:column;
+    gap:9px;
+}
+
+.dashboard-content .event-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+
+    padding:11px 12px;
+
+    border:1px solid var(--line);
+    border-radius:11px;
+
+    background:#fff;
+}
+
+.dashboard-content .event-row strong{
+    font-size:10px;
+}
+
+.dashboard-content .event-dates{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+
+    color:var(--muted);
+    font-size:9px;
+}
+
+.dashboard-content .empty-events{
+    padding:30px 10px;
+    text-align:center;
+    color:var(--muted);
+    font-size:10px;
+}
+
+/* =========================================
+   TOP GOVERNORATES
+========================================= */
+
+.dashboard-content .top-table{
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+.dashboard-content .top-table th, .dashboard-content .top-table td{
+    padding:
+        9px 8px;
+
+    border-bottom:
+        1px solid #F0E8E2;
+
+    text-align:right;
+
+    font-size:9px;
+}
+
+.dashboard-content .top-table th{
+    color:#7F6B63;
+
+    background:#FBF8F5;
+
+    font-weight:800;
+}
+
+.dashboard-content .top-table tr:last-child td{
+    border-bottom:0;
+}
+
+.dashboard-content .rank{
+    width:29px;
+    height:29px;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:var(--brown-100);
+
+    color:var(--brown-900);
+
+    font-weight:800;
+}
+
+/* =========================================
+   MONTHLY + DEPARTMENT
+========================================= */
+
+.dashboard-content .lower-grid{
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        minmax(0,1fr);
+
+    gap:12px;
+
+    margin-top:12px;
+}
+
+.dashboard-content .lower-grid .wide{
+    grid-column:1 / -1;
+}
+
+.dashboard-content .large-chart{
+    position:relative;
+
+    height:300px;
+}
+
+.dashboard-content .department-note{
+    display:inline-flex;
+    align-items:center;
+
+    margin-top:7px;
+
+    padding:5px 9px;
+
+    border-radius:999px;
+
+    background:var(--brown-100);
+    color:var(--brown-800);
+
+    font-size:9px;
+    font-weight:800;
+}
+
+
+
+/* =========================================
+   TASKS / ACTION CENTER
+========================================= */
+
+.dashboard-content .tasks-panel{
+    margin-bottom:12px;
+    padding:16px;
+    border:1px solid var(--line);
+    border-radius:14px;
+    background:#fff;
+    box-shadow:0 7px 20px rgba(78,39,30,.05);
+}
+
+.dashboard-content .tasks-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:18px;
+    margin-bottom:13px;
+}
+
+.dashboard-content .tasks-eyebrow{
+    display:block;
+    margin-bottom:3px;
+    color:var(--brown-600);
+    font-size:8px;
+    font-weight:800;
+}
+
+.dashboard-content .tasks-head h2{
+    margin:0;
+    color:var(--brown-900);
+    font-size:15px;
+    font-weight:900;
+}
+
+.dashboard-content .tasks-head p{
+    margin:4px 0 0;
+    color:var(--muted);
+    font-size:9px;
+}
+
+.dashboard-content .tasks-summary{
+    min-width:100px;
+    padding:8px 12px;
+    border-radius:10px;
+    background:var(--brown-100);
+    color:var(--brown-900);
+    text-align:center;
+    font-size:19px;
+    font-weight:900;
+}
+
+.dashboard-content .tasks-summary span{
+    display:block;
+    margin-top:1px;
+    color:var(--muted);
+    font-size:7px;
+    font-weight:700;
+}
+
+.dashboard-content .tasks-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:9px;
+}
+
+.dashboard-content .task-card{
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    min-height:76px;
+    padding:11px;
+    overflow:hidden;
+    border:1px solid var(--line);
+    border-radius:11px;
+    background:#faf9f8;
+}
+
+.dashboard-content .task-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    right:0;
+    bottom:0;
+    width:3px;
+    background:var(--brown-300);
+}
+
+.dashboard-content .task-urgent::before{
+    background:var(--brown-900);
+}
+
+.dashboard-content .task-attention::before{
+    background:var(--brown-600);
+}
+
+.dashboard-content .task-done{
+    opacity:.72;
+}
+
+.dashboard-content .task-icon{
+    width:36px;
+    height:36px;
+    flex:0 0 36px;
+    display:grid;
+    place-items:center;
+    border-radius:9px;
+    background:#fff;
+    border:1px solid var(--line);
+    color:var(--brown-900);
+    font-size:16px;
+    font-weight:900;
+}
+
+.dashboard-content .task-content{
+    min-width:0;
+    flex:1;
+}
+
+.dashboard-content .task-title-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+}
+
+.dashboard-content .task-title-row h3{
+    margin:0;
+    color:var(--brown-900);
+    font-size:9px;
+    font-weight:900;
+}
+
+.dashboard-content .task-count{
+    flex:0 0 auto;
+    color:var(--brown-900);
+    font-size:17px;
+    font-weight:900;
+}
+
+.dashboard-content .task-content p{
+    margin:3px 0 0;
+    color:var(--muted);
+    font-size:8px;
+    line-height:1.55;
+}
+
+@media(max-width:1000px){
+    .dashboard-content .tasks-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:600px){
+    .dashboard-content .tasks-head{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+    .dashboard-content .tasks-summary{
+        width:100%;
+    }
+}
+
+/* =========================================
+   CALM DASHBOARD LAYOUT
+========================================= */
+
+.dashboard-content .kpi-grid{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;
+}
+
+.dashboard-content .kpi-card{
+    min-height:108px;
+    padding:14px 15px;
+}
+
+.dashboard-content .kpi-icon{
+    width:48px;
+    height:48px;
+    font-size:21px;
+}
+
+.dashboard-content .kpi-value{
+    font-size:27px;
+}
+
+.dashboard-content .calm-overview-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+    margin-bottom:12px;
+}
+
+.dashboard-content .compact-panel{
+    min-height:235px;
+}
+
+.dashboard-content .small-chart{
+    height:180px !important;
+}
+
+.dashboard-content .geography-panel{
+    margin-bottom:12px;
+}
+
+.dashboard-content .geography-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.dashboard-content .geography-body{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+}
+
+.dashboard-content .geography-panel .map-wrap{
+    min-height:330px;
+    height:330px;
+    padding:0 18px;
+}
+
+.dashboard-content .geography-panel .syria-map{
+    height:330px;
+    max-width:980px;
+    margin:0 auto;
+}
+
+.dashboard-content .top-governorates-strip{
+    display:grid;
+    grid-template-columns:repeat(5,minmax(0,1fr));
+    gap:8px;
+    padding:0 16px 16px;
+}
+
+.dashboard-content .gov-rank-item{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    min-width:0;
+    padding:10px 11px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    background:#faf8f7;
+}
+
+.dashboard-content .gov-rank-number{
+    width:27px;
+    height:27px;
+    flex:0 0 27px;
+    display:grid;
+    place-items:center;
+    border-radius:50%;
+    background:var(--primary);
+    color:#fff;
+    font-size:9px;
+    font-weight:800;
+}
+
+.dashboard-content .gov-rank-info{
+    min-width:0;
+}
+
+.dashboard-content .gov-rank-info strong{
+    display:block;
+    overflow:hidden;
+    white-space:nowrap;
+    text-overflow:ellipsis;
+    font-size:10px;
+}
+
+.dashboard-content .gov-rank-info span{
+    display:block;
+    margin-top:2px;
+    color:var(--muted);
+    font-size:9px;
+}
+
+.dashboard-content .events-compact-list{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;
+    padding:0 16px 16px;
+}
+
+.dashboard-content .event-compact-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:10px 12px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    background:#faf8f7;
+}
+
+.dashboard-content .event-compact-row strong{
+    display:block;
+    font-size:10px;
+}
+
+.dashboard-content .event-compact-row small{
+    display:block;
+    margin-top:2px;
+    color:var(--muted);
+    font-size:8px;
+}
+
+.dashboard-content .event-compact-date{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    flex:0 0 auto;
+    color:var(--muted);
+    font-size:9px;
+}
+
+.dashboard-content .date-arrow{
+    color:var(--primary);
+}
+
+.dashboard-content .main-trend-panel{
+    margin-top:0;
+}
+
+.dashboard-content .main-trend-panel .large-chart{
+    height:230px;
+}
+
+@media(max-width:1100px){
+    .dashboard-content .top-governorates-strip{
+        grid-template-columns:repeat(3,minmax(0,1fr));
+    }
+
+    .dashboard-content .events-compact-list{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:760px){
+    .dashboard-content .calm-overview-grid{
+        grid-template-columns:1fr;
+    }
+
+    .dashboard-content .top-governorates-strip{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .dashboard-content .geography-panel .map-wrap{
+        overflow-x:auto;
+    }
+
+    .dashboard-content .geography-panel .syria-map{
+        min-width:700px;
+    }
+}
+
+@media(max-width:500px){
+    .dashboard-content .top-governorates-strip{
+        grid-template-columns:1fr;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media(max-width:1350px){
+
+    .dashboard-content .analytics-grid{
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+    .dashboard-content .map-panel{
+        grid-column:1 / -1;
+        grid-row:auto;
+    }
+
+    .dashboard-content .map-wrap, .dashboard-content .syria-map{
+        min-height:560px;
+        height:560px;
+    }
+}
+
+@media(max-width:1050px){
+
+    .dashboard-content .kpi-grid{
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+    .dashboard-content .analytics-grid, .dashboard-content .lower-grid{
+        grid-template-columns:1fr;
+    }
+
+    .dashboard-content .lower-grid .wide{
+        grid-column:auto;
+    }
+}
+
+@media(max-width:768px){
+
+    .dashboard-content{
+        
+    }
+
+    .dashboard-content.main-content{
+        margin-right:var(--sidebar, 275px);
+
+        padding:
+            12px 10px
+            30px;
+    }
+
+    .dashboard-content .dashboard-top{
+        flex-direction:column;
+    }
+
+    .dashboard-content .dashboard-controls{
+        width:100%;
+        justify-content:space-between;
+    }
+
+    .dashboard-content .map-wrap{
+        overflow-x:auto;
+    }
+
+    .dashboard-content .syria-map{
+        min-width:760px;
+    }
+}
+
+@media(max-width:500px){
+
+    .dashboard-content .kpi-grid{
+        grid-template-columns:1fr;
+    }
+
+    .dashboard-content .kpi-card{
+        min-height:110px;
+    }
+
+    .dashboard-content .chart-box{
+        height:280px;
+    }
+}
+
+
+.dashboard-content{box-sizing:border-box;}
+@media(max-width:768px){.dashboard-content.main-content{margin-right:0;padding-top:70px;}}
+body:has(.dashboard-content){margin:0;}
+
+.dashboard-content .extracted-style-1{position:relative;display:inline-block;}
+
+.dashboard-content .extracted-style-2{position:absolute;
+            left:-7px;
+            bottom:-6px;
+            width:17px;
+            height:17px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            border-radius:50%;
+            background:#4E271E;
+            color:#fff;
+            font-size:12px;
+            font-weight:800;
+            line-height:1;}

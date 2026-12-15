@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+.logout-page, .logout-page * { box-sizing: border-box; }
+.logout-page { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px; background: #f5f3f3; color: #4E271E; font-family: Cairo, Tahoma, Arial, sans-serif; }
+.logout-page .logout-card { width: min(100%, 460px); padding: 36px 32px; text-align: center; background: #fff; border: 1px solid #e5e0e1; border-radius: 22px; box-shadow: 0 12px 40px rgba(78,39,30,.09); }
+.logout-page .logout-symbol { display: grid; place-items: center; width: 68px; height: 68px; margin: 0 auto 18px; border-radius: 20px; background: #f1e7e8; }
+.logout-page .logout-brand { margin: 0; font-size: 13px; font-weight: 600; color: #85736d; }
+.logout-page h1 { margin: 8px 0 12px; font-size: 27px; line-height: 1.5; }
+.logout-page .logout-description { margin: 0 0 28px; color: #786964; font-size: 15px; line-height: 1.9; }
+.logout-page .logout-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.logout-page .logout-actions button, .logout-page .logout-actions a { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 14px; border: 0; border-radius: 11px; font: inherit; font-weight: 700; font-size: 14px; text-decoration: none; cursor: pointer; }
+.logout-page .logout-actions button { background: #4E271E; color: #fff; }
+.logout-page .logout-actions a { background: #eee9e7; color: #4E271E; }
+.logout-page .logout-actions button:hover { background: #66382c; }
+.logout-page .logout-actions a:hover { background: #e4dcda; }
+.logout-page .logout-actions :focus-visible { outline: 2px solid #4E271E; outline-offset: 3px; }
+@media (max-width: 420px) { .logout-page .logout-card { padding: 28px 20px; } .logout-page .logout-actions { grid-template-columns: 1fr; } }

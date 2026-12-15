@@ -1,0 +1,23 @@
+.department-approvals{box-sizing:border-box;margin-right:calc(var(--sidebar,275px) + 10px);padding:26px;color:#4e271e;font-family:Cairo,Tahoma,Arial,sans-serif;background:#f5f3f3;min-height:100vh}.department-approvals .approval-card{background:white;border:1px solid #ded7d5;border-radius:14px;padding:18px;margin:12px 0}.department-approvals .approval-filters{display:flex;flex-wrap:wrap;gap:8px}.department-approvals a{display:inline-block;padding:8px 14px;border-radius:8px;color:#4e271e;background:#eee7e5;text-decoration:none}.department-approvals a.selected,.department-approvals .correction-link{background:#4e271e;color:white}.department-approvals .REJECTED{color:#a12727}.department-approvals .APPROVED{color:#24613f}.department-approvals .PENDING{color:#806000}.department-approvals .approval-note{white-space:pre-wrap;overflow-wrap:anywhere;background:#f8eeee;padding:10px;border-radius:8px}@media(max-width:768px){.department-approvals{margin-right:0;padding:75px 15px 20px}}
+
+.department-approvals .approval-details{border:1px solid #e5dfdc;border-radius:8px;padding:12px;margin:12px 0}.department-approvals .approval-details dl{display:grid;grid-template-columns:minmax(100px,1fr) 2fr;gap:8px}.department-approvals .approval-details dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.department-approvals .approval-details dt{font-weight:bold}
+
+/* Responsive approval cards; scoped to the page content only. */
+.department-approvals {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-content: start;
+    align-items: start;
+}
+.department-approvals > :not(.approval-card) { grid-column: 1 / -1; margin-block: 0; }
+.department-approvals > .approval-card { min-width: 0; margin: 0; padding: 18px; overflow-wrap: anywhere; }
+.department-approvals .approval-card h3 { margin: 0 0 10px; }
+.department-approvals .approval-card p { margin: 10px 0; line-height: 1.7; }
+.department-approvals .approval-details { min-width: 0; }
+.department-approvals .approval-details h4 { margin: 0 0 12px; }
+.department-approvals .approval-details dl { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); margin: 0; gap: 8px 12px; }
+.department-approvals .approval-details dt, .department-approvals .approval-details dd { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 1100px) {
+    .department-approvals { grid-template-columns: minmax(0, 1fr); }
+}

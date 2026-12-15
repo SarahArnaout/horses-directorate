@@ -1,0 +1,281 @@
+:root {
+            --primary: #4E271E;
+            --bg: #f5f3f3;
+            --border: #e5e0e1;
+            --muted: #817679;
+            --sidebar: 275px;
+
+            --success-bg: #e5f2e8;
+            --success-text: #2d663a;
+
+            --danger-bg: #f7e6e8;
+            --danger-text: #8b3541;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Cairo", Tahoma, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--primary);
+        }
+
+        button,
+        input,
+        select {
+            font-family: inherit;
+        }
+
+        .admin-page {
+            margin-right: calc(var(--sidebar) + 18px);
+            padding: 28px 30px 50px;
+        }
+
+
+        /* Header
+        ----------------------------------------- */
+
+        .head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 18px;
+        }
+
+        .head h1 {
+            margin: 0;
+            font-size: 20px;
+        }
+
+
+        /* Card
+        ----------------------------------------- */
+
+        .card {
+            margin-bottom: 16px;
+            overflow: hidden;
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            box-shadow:
+                0 8px 25px rgba(56, 28, 16, 0.05);
+        }
+
+
+        /* Alerts
+        ----------------------------------------- */
+
+        .alert {
+            margin-bottom: 15px;
+            padding: 12px 14px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .alert-success {
+            background: var(--success-bg);
+            color: var(--success-text);
+        }
+
+        .alert-error {
+            background: var(--danger-bg);
+            color: var(--danger-text);
+        }
+
+
+        /* Statistics
+        ----------------------------------------- */
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .stat {
+            padding: 15px;
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 13px;
+        }
+
+        .stat span {
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .stat strong {
+            display: block;
+            margin-top: 5px;
+            font-size: 24px;
+        }
+
+
+        /* Filters
+        ----------------------------------------- */
+
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            padding: 14px;
+        }
+
+        .filters input,
+        .filters select {
+            height: 42px;
+            padding: 0 11px;
+            background: #fff;
+            border: 1px solid #d9d2d4;
+            border-radius: 9px;
+            outline: none;
+        }
+
+        .filters input {
+            min-width: 260px;
+        }
+
+
+        /* Buttons
+        ----------------------------------------- */
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: 40px;
+            padding: 0 14px;
+            border: 0;
+            border-radius: 9px;
+            font-size: 12px;
+            font-weight: 800;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .btn-main {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .btn-success {
+            background: var(--success-bg);
+            color: var(--success-text);
+        }
+
+        .btn-danger {
+            background: var(--danger-bg);
+            color: var(--danger-text);
+        }
+
+        .btn-soft {
+            background: #eee9ea;
+            color: var(--primary);
+        }
+
+        .actions {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+
+        /* Table
+        ----------------------------------------- */
+
+        .table-wrap {
+            overflow: auto;
+        }
+
+        table {
+            width: 100%;
+            min-width: 900px;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 12px 13px;
+            border-bottom: 1px solid #eee9ea;
+            text-align: right;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        th {
+            background: #faf8f8;
+            color: #766b6e;
+            font-size: 11px;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: 0;
+        }
+
+
+        /* Status Badge
+        ----------------------------------------- */
+
+        .badge {
+            display: inline-flex;
+            padding: 5px 9px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 800;
+        }
+
+        .badge-active {
+            background: var(--success-bg);
+            color: var(--success-text);
+        }
+
+        .badge-inactive {
+            background: var(--danger-bg);
+            color: var(--danger-text);
+        }
+
+
+        /* Empty State
+        ----------------------------------------- */
+
+        .empty-row {
+            padding: 30px;
+            color: var(--muted);
+            text-align: center;
+        }
+
+
+        /* Responsive
+        ----------------------------------------- */
+
+        @media (max-width: 768px) {
+
+            :root {
+                --sidebar: 76px;
+            }
+
+            .admin-page {
+                margin-right: var(--sidebar);
+                padding: 14px;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .filters input,
+            .filters select {
+                width: 100%;
+                min-width: 100%;
+            }
+
+            .actions {
+                min-width: max-content;
+            }
+        }

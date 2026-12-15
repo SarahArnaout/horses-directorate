@@ -1,0 +1,51 @@
+
+.horse-search-component {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+    gap: 12px;
+    grid-column: 1 / -1;
+    width: 100%;
+    flex: 1 0 100%;
+    box-sizing: border-box;
+    font-family: inherit;
+    color: inherit;
+}
+
+.horse-search-component .hs-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+    margin: 0;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.horse-search-component .hs-field input:not([type=checkbox]),
+.horse-search-component .hs-field select {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    padding: 8px 10px;
+    border: 1px solid #ded7d5;
+    border-radius: 8px;
+    background: #fff;
+    color: #382e2f;
+    font: inherit;
+    font-weight: 400;
+}
+
+.horse-search-component .hs-field input:focus,
+.horse-search-component .hs-field select:focus {
+    outline: 2px solid #89675b;
+    outline-offset: 1px;
+}
+
+.horse-search-component .hs-field input[type=checkbox] {
+    align-self: flex-start;
+}
+
+.horse-search-component * {
+    box-sizing: border-box;
+}
