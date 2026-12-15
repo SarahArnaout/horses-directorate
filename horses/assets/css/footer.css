@@ -1,0 +1,65 @@
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.site-footer{
+    padding:45px 0 18px;
+
+    background:#2f211d;
+
+    color:#fff;
+}
+
+.footer-grid{
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:30px;
+}
+
+.footer-brand{
+    font-size:16px;
+    font-weight:800;
+}
+
+.footer-grid p{
+    max-width:480px;
+
+    color:#bcaea8;
+
+    font-size:13px;
+    line-height:1.8;
+}
+
+.footer-links{
+    display:flex;
+
+    gap:15px;
+
+    align-items:start;
+}
+
+.footer-links a{
+    color:#d6cbc6;
+
+    text-decoration:none;
+
+    font-size:13px;
+}
+
+.copyright{
+    width:min(1180px,calc(100% - 36px));
+
+    margin:28px auto 0;
+
+    padding-top:16px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    color:#9d908b;
+
+    font-size:13px;
+}
+
+

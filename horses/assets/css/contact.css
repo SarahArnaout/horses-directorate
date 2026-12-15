@@ -1,0 +1,76 @@
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact-section{
+    padding:34px 0 90px;
+}
+
+.contact-card{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:56px;
+
+    padding:48px;
+
+    border-radius:26px;
+
+    background:var(--brown);
+
+    color:#fff;
+}
+
+.light-eyebrow{
+    color:#d7c4b9;
+}
+
+.contact-copy h2{
+    color:#fff;
+}
+
+.contact-copy p{
+    margin:0;
+
+    color:#decfc7;
+
+    font-size:15px;
+    line-height:2;
+}
+
+.contact-items{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:10px;
+}
+
+.contact-item{
+    padding:15px;
+
+    border:1px solid rgba(255,255,255,.14);
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.05);
+}
+
+.contact-item span{
+    display:block;
+
+    color:#d9c9c0;
+
+    font-size:13px;
+}
+
+.contact-item strong{
+    display:block;
+
+    margin-top:5px;
+
+    font-size:14px;
+}
+
+

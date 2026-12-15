@@ -1,0 +1,107 @@
+/* Dedicated About Us page */
+.about-page-title{
+    position:relative;
+    overflow:hidden;
+    padding:68px 0 58px;
+    border-bottom:1px solid var(--line);
+    background:
+        radial-gradient(circle at 12% 10%,rgba(155,142,135,.12),transparent 29%),
+        linear-gradient(180deg,#fffdfb 0%,#f7f2ee 100%);
+}
+
+.about-page-title::after{
+    content:"";
+    position:absolute;
+    width:250px;
+    height:250px;
+    left:-100px;
+    bottom:-155px;
+    border:1px solid rgba(78,39,30,.08);
+    border-radius:50%;
+}
+
+.about-page-title-inner{
+    position:relative;
+    z-index:1;
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.about-page-title h1{
+    margin:0 0 9px;
+    color:var(--brown);
+    font-size:clamp(32px,4vw,44px);
+    line-height:1.35;
+    font-weight:800;
+}
+
+.about-page-title p{
+    max-width:720px;
+    margin:0;
+    color:var(--muted);
+    font-size:15px;
+    line-height:2;
+}
+
+.about-page-number{
+    color:rgba(78,39,30,.13);
+    font-size:68px;
+    font-weight:800;
+    line-height:1;
+    user-select:none;
+}
+
+.about-page-title + .home-about{
+    padding-top:72px;
+}
+
+.about-page-title + .home-about .home-section-head{
+    max-width:820px;
+    margin-bottom:38px;
+}
+
+.about-page-title + .home-about .home-about-main{
+    position:relative;
+    padding:34px;
+    border:1px solid var(--line);
+    border-radius:20px;
+    background:#fff;
+    box-shadow:0 14px 38px rgba(64,39,31,.05);
+}
+
+.about-page-title + .home-about .home-about-main::before{
+    content:"";
+    position:absolute;
+    right:0;
+    top:28px;
+    width:4px;
+    height:60px;
+    border-radius:4px 0 0 4px;
+    background:var(--brown);
+}
+
+.about-page-title + .home-about .home-about-main p{
+    color:var(--muted);
+    font-size:15px;
+    line-height:2.15;
+}
+
+.about-page-title + .home-about .home-vision-card{
+    border:1px solid var(--line);
+    border-radius:18px;
+    background:#faf7f5;
+    box-shadow:none;
+}
+
+.about-page-title ~ .home-work{
+    border-top:1px solid var(--line);
+    background:#faf7f5;
+}
+
+.about-page-title ~ .home-contact{
+    border-top:1px solid var(--line);
+}
+
+

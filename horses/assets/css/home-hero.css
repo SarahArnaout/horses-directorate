@@ -1,0 +1,53 @@
+/* =========================================================
+   HERO TEXT
+========================================================= */
+
+.eyebrow{
+    display:inline-block;
+
+    margin-bottom:12px;
+
+    color:var(--brown-2);
+
+    font-size:13px;
+    font-weight:700;
+
+    letter-spacing:.08em;
+}
+
+.hero-copy h1,
+.page-hero h1,
+.detail-info h1,
+.about-copy h2,
+.section-heading h2,
+.contact-copy h2{
+    margin-top:0;
+
+    color:var(--brown);
+
+    font-size:25px;
+    line-height:1.6;
+
+    font-weight:800;
+}
+
+.hero-copy p{
+    max-width:600px;
+
+    margin:20px 0 0;
+
+    color:var(--muted);
+
+    font-size:15px;
+    line-height:2;
+}
+
+.hero-actions{
+    display:flex;
+
+    gap:10px;
+
+    margin-top:28px;
+}
+
+

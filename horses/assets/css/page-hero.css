@@ -1,0 +1,28 @@
+/* =========================================================
+   PAGE HERO
+========================================================= */
+
+.page-hero.compact{
+    padding:55px 0 48px;
+
+    border-bottom:1px solid var(--line);
+
+    background:#f8f3ef;
+}
+
+.page-hero.compact h1{
+    margin:0;
+
+    font-size:25px;
+}
+
+.page-hero.compact p{
+    margin:8px 0 0;
+
+    color:var(--muted);
+
+    font-size:15px;
+    line-height:2;
+}
+
+

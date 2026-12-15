@@ -1,0 +1,125 @@
+/* =========================================================
+   NAVBAR — right aligned navigation + fixed brand + dropdown
+========================================================= */
+@media (min-width:761px){
+    .nav-shell{
+        position:relative;
+        justify-content:flex-start;
+        direction:rtl;
+    }
+
+    .brand{
+        flex:0 0 auto;
+        white-space:nowrap;
+    }
+
+    .main-nav{
+        flex:1;
+        justify-content:center;
+        direction:rtl;
+    }
+}
+
+.nav-dropdown{
+    position:relative;
+}
+
+.nav-dropdown-toggle{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    padding:10px 13px;
+    border:0;
+    border-radius:999px;
+    background:transparent;
+    color:inherit;
+    font-family:"Cairo",Tahoma,Arial,sans-serif;
+    font-size:14px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.2s ease;
+}
+
+.dropdown-arrow{
+    display:inline-block;
+    font-size:16px;
+    line-height:1;
+    transition:transform .2s ease;
+}
+
+.nav-dropdown:hover .nav-dropdown-toggle,
+.nav-dropdown:focus-within .nav-dropdown-toggle,
+.nav-dropdown-toggle.active{
+    background:var(--brown);
+    color:#fff;
+}
+
+.nav-dropdown:hover .dropdown-arrow,
+.nav-dropdown:focus-within .dropdown-arrow{
+    transform:rotate(180deg);
+}
+
+.nav-dropdown-menu{
+    position:absolute;
+    top:calc(100% + 8px);
+    right:0;
+    z-index:1100;
+    min-width:230px;
+    padding:8px;
+    border:1px solid var(--line);
+    border-radius:14px;
+    background:#fff;
+    box-shadow:var(--shadow);
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(8px);
+    transition:.2s ease;
+}
+
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+}
+
+.main-nav .nav-dropdown-menu a{
+    display:block;
+    width:100%;
+    padding:10px 12px;
+    border-radius:9px;
+    text-align:right;
+    white-space:nowrap;
+}
+
+@media(max-width:760px){
+    .nav-dropdown{
+        width:100%;
+    }
+
+    .nav-dropdown-toggle{
+        width:100%;
+        justify-content:center;
+    }
+
+    .nav-dropdown-menu{
+        position:static;
+        display:none;
+        min-width:0;
+        margin-top:4px;
+        padding:5px;
+        border:0;
+        box-shadow:none;
+        opacity:1;
+        visibility:visible;
+        transform:none;
+        background:#faf7f5;
+    }
+
+    .nav-dropdown:hover .nav-dropdown-menu,
+    .nav-dropdown:focus-within .nav-dropdown-menu{
+        display:block;
+    }
+}
+
+

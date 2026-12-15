@@ -1,0 +1,52 @@
+/*root*/
+:root{
+    --ink:#34241f;
+    --brown:#4e271e;
+    --brown-2:#6f493d;
+    --taupe:#9f8b81;
+    --sand:#e9dfd7;
+    --cream:#f7f3ef;
+    --paper:#fffdfb;
+    --line:#e4dad4;
+    --muted:#786b66;
+    --shadow:0 18px 50px rgba(64,39,31,.08);
+    --radius:22px;
+}
+
+
+/* =========================================================
+   GENERAL
+========================================================= */
+
+*{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+
+    font-family:"Cairo",Tahoma,Arial,sans-serif;
+
+    background:var(--paper);
+    color:var(--ink);
+}
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+a{
+    color:inherit;
+}
+
+.container{
+    width:min(1180px,calc(100% - 36px));
+    margin-inline:auto;
+}
+
+
